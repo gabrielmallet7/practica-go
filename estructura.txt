@@ -1,0 +1,32 @@
+Listado de rutas de carpetas para el volumen Nuevo vol
+El número de serie del volumen es AC6C-C108
+D:.
+¦   estructura.txt
+¦   
++---crud_aviones
+    ¦   go.mod
+    ¦   go.sum
+    ¦   main.go
+    ¦   
+    +---database
+    ¦       db.go
+    ¦       mongo.go
+    ¦       
+    +---dto
+    ¦       avion.go
+    ¦       
+    +---handlers
+    ¦       avion_handler.go
+    ¦       
+    +---model
+    ¦       avion.go
+    ¦       
+    +---repositories
+    ¦       avion_repository.go
+    ¦       
+    +---services
+    ¦       avion_service.go
+    ¦       
+    +---utils
+            avion_utils.go
+            
